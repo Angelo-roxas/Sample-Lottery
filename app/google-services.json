@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "486234565975",
+    "project_id": "lottery-event-sprite",
+    "storage_bucket": "lottery-event-sprite.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486234565975:android:a0e8f602727217491f6212",
+        "android_client_info": {
+          "package_name": "com.example.sample_lottery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5O9L3f4mxQ73pURja77midCcgWogyd0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
